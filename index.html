@@ -1,1 +1,196 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f1e7">
+  <meta name="description" content="Demo Cafe - Scan, order and enjoy delicious food.">
+
+  <title>Demo Cafe | Digital Menu</title>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- CUSTOMER WEBSITE -->
+  <div id="customerPage">
+
+    <header class="header">
+      <a href="#" class="logo">
+        <span class="logo-icon">D</span>
+        <span>demo cafe<span class="logo-dot">.</span></span>
+      </a>
+
+      <div class="table-badge">
+        <span class="status-dot"></span>
+        Table <span id="tableNumber">01</span>
+      </div>
+    </header>
+
+    <main>
+
+      <!-- HERO -->
+      <section class="hero">
+        <div class="hero-content">
+          <span class="eyebrow">WELCOME TO DEMO CAFE</span>
+
+          <h1>
+            Good food.<br>
+            <span>Good mood.</span>
+          </h1>
+
+          <p>
+            Fresh flavours, delicious moments.
+            Explore our menu and order directly from your table.
+          </p>
+
+          <a href="#menu" class="primary-button">
+            Explore Menu ↓
+          </a>
+        </div>
+      </section>
+
+      <!-- MENU -->
+      <section class="menu-section" id="menu">
+
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">MADE WITH LOVE</span>
+            <h2>Our Menu</h2>
+            <p>Discover something delicious.</p>
+          </div>
+
+          <button class="cart-button" id="cartButton">
+            🛒 Cart <span id="cartCount">0</span>
+          </button>
+        </div>
+
+        <!-- CATEGORIES -->
+        <div class="categories" id="categories">
+          <button class="category active" data-category="All">All</button>
+          <button class="category" data-category="Pizza">Pizza</button>
+          <button class="category" data-category="Burgers">Burgers</button>
+          <button class="category" data-category="Coffee">Coffee</button>
+          <button class="category" data-category="Drinks">Drinks</button>
+          <button class="category" data-category="Desserts">Desserts</button>
+        </div>
+
+        <!-- FOOD CARDS -->
+        <div class="food-grid" id="foodGrid"></div>
+
+      </section>
+
+      <!-- CART -->
+      <section class="cart-section" id="cartSection">
+
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">YOUR SELECTION</span>
+            <h2>Your Cart</h2>
+          </div>
+        </div>
+
+        <div id="cartItems">
+          <p class="empty-message">Your cart is empty.</p>
+        </div>
+
+        <div class="cart-total">
+          <span>Total Amount</span>
+          <strong id="cartTotal">₹0</strong>
+        </div>
+
+        <label for="instructions">Special instructions</label>
+
+        <textarea
+          id="instructions"
+          placeholder="Any special requests?"
+        ></textarea>
+
+        <button class="primary-button full-button" id="placeOrder">
+          Place Order
+        </button>
+
+      </section>
+
+      <!-- ORDER CONFIRMATION -->
+      <section class="order-section" id="orderSection">
+
+        <span class="eyebrow">THANK YOU</span>
+
+        <h2>Your order is placed!</h2>
+
+        <p>
+          Order number:
+          <strong id="orderNumber"></strong>
+        </p>
+
+        <p>
+          Table:
+          <strong id="orderTable"></strong>
+        </p>
+
+        <div class="order-status" id="orderStatus">
+          Order received
+        </div>
+
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <h3>demo cafe.</h3>
+      <p>Good food. Good mood.</p>
+      <small>Powered by SmartCafe Ordering System</small>
+    </footer>
+
+  </div>
+
+  <!-- KITCHEN DASHBOARD -->
+  <div id="kitchenPage" class="kitchen-page">
+
+    <header class="kitchen-header">
+
+      <div>
+        <span class="eyebrow">DEMO CAFE</span>
+        <h1>Kitchen Dashboard</h1>
+      </div>
+
+      <span class="live-label">● LIVE DEMO</span>
+
+    </header>
+
+    <!-- ORDER COUNTS -->
+    <div class="kitchen-stats">
+
+      <div class="stat-card">
+        <span>New Orders</span>
+        <strong id="newCount">0</strong>
+      </div>
+
+      <div class="stat-card">
+        <span>Preparing</span>
+        <strong id="preparingCount">0</strong>
+      </div>
+
+      <div class="stat-card">
+        <span>Ready</span>
+        <strong id="readyCount">0</strong>
+      </div>
+
+    </div>
+
+    <!-- KITCHEN ORDERS -->
+    <div class="kitchen-orders" id="kitchenOrders"></div>
+
+  </div>
+
+  <!-- JAVASCRIPT -->
+  <script src="js/menu.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>
+ 
