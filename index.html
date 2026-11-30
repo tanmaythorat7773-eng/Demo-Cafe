@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fbf5eb">
+  <title>Demo Cafe | Order Online</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="brand">☕ Demo Cafe</div>
+  <div class="tagline">Fresh · Tasty · Delicious</div>
+</header>
+
+<section class="hero">
+  <div>
+    <h1>Welcome to<br>Demo Cafe</h1>
+    <p>Delicious food, freshly prepared for you.</p>
+  </div>
+</section>
+
+<main class="main">
+
+  <section class="menu-section">
+    <h2>Explore Our Menu 🍽️</h2>
+
+    <input
+      type="search"
+      id="search-food"
+      placeholder="Search your favourite food..."
+    >
+
+    <div id="menu-container" class="menu-grid">
+      <p>Loading menu...</p>
+    </div>
+  </section>
+
+  <section class="cart-section" id="cart">
+    <h2>🛒 Your Cart</h2>
+
+    <div id="cart-items">
+      <p>Your cart is empty.</p>
+    </div>
+
+    <div class="total-row">
+      <strong>Total:</strong>
+      <strong id="total">₹0</strong>
+    </div>
+
+    <button class="order-button" onclick="placeOrder()">
+      Place Order
+    </button>
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2026 Demo Cafe. All Rights Reserved.</p>
+  <p>Thank you for visiting us!</p>
+</footer>
+
+<!-- Checkout popup -->
+<div id="checkout-modal" class="modal">
+  <div class="modal-content">
+    <button class="close-button" onclick="closeCheckout()">×</button>
+    <h2>Complete Your Order</h2>
+
+    <label for="customer-name">Your Name</label>
+    <input id="customer-name" placeholder="Enter your name">
+
+    <label for="table-number">Table Number</label>
+    <input id="table-number" placeholder="Enter table number">
+
+    <p id="checkout-total"></p>
+
+    <button class="order-button" onclick="confirmOrder()">
+      Confirm Order
+    </button>
+  </div>
+</div>
+
+<script src="js/menu.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>
